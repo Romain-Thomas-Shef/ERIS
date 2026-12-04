@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#073f3e"/>
+  <text x="32" y="46" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="42" font-weight="700" fill="#ffffff">E</text>
+  <rect x="14" y="52" width="36" height="4" rx="2" fill="#f5c77e"/>
+</svg>
