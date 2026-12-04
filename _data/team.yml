@@ -1,0 +1,21 @@
+- name: Romain Thomas (PI)
+  role: Lead
+  org: The University of Sheffield
+  bio: Head of RSE, two-time RSECon chair and JOSS editor; leads local RSE recognition efforts.
+  email: romain.thomas@sheffield.ac.uk
+- name: David Shaw
+  role: Co-lead
+  org: University of York
+  bio: RSE Team Lead; experienced in pushing for the standardisation of central RSE teams.
+- name: John Fozard
+  role: Co-lead
+  org: Lancaster University
+  bio: Senior RSE and RSECon26 sponsorship chair; brings direct insight into the embedded RSE model.
+- name: Andrew Jerrison
+  role: Co-lead
+  org: University of Manchester
+  bio: Senior RSE; member of the project and service management group, leading various RSE engagements.
+- name: Simon Hettrick
+  role: Co-lead
+  org: University of Southampton / Software Sustainability Institute
+  bio: Professor of RSE, Director of the Research Software group, and Chair of The Hidden REF.

@@ -1,0 +1,15 @@
+title: "Project ERIS"
+tagline: "Evaluating RSE Impact and Scope"
+description: >-
+  A DisCouRSE pilot project developing a replicable methodology that research
+  software engineering (RSE) teams can use to measure the impact of their work.
+# For a GitHub project site served at https://<user>.github.io/ERIS, keep baseurl as "/ERIS".
+baseurl: "/ERIS"
+url: ""
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - "*.pdf"
+  - vendor
