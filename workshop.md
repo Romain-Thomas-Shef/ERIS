@@ -32,6 +32,7 @@ This is a draft agenda and may change.
   <tr><td>14:00 – 15:30</td><td>Group work</td></tr>
   <tr><td>15:30 – 16:00</td><td>Coffee break</td></tr>
   <tr><td>16:00 – 17:00</td><td>Discussion</td></tr>
+  <tr><td>Evening (TBC)</td><td>Workshop dinner, sponsored by the Society of Research Software Engineering</td></tr>
 </table>
 
 ### Tuesday 15 December
