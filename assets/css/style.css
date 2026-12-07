@@ -73,3 +73,4 @@ th { color: var(--muted); font-weight: 600; }
 .agenda tr:nth-child(even) td { background: var(--sand); }
 h3 { color: var(--accent); margin-top: 1.75rem; }
 .team .email { margin-top: .6rem; font-size: .9rem; overflow-wrap: anywhere; }
+.agenda .chair { color: var(--muted); font-size: .88rem; font-style: italic; }
