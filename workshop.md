@@ -17,7 +17,7 @@ The first ERIS workshop launches **Phase 1: Design**. Together we will agree wha
 - Agree a shared definition of RSE impact.
 - Map the full range of RSE activities, including those that institutional systems don't record.
 - Compare what each partner team currently records, and how.
-- Agree a common approach and a draft methodology for the Sheffield pilot (Phase 2).
+- Agree a common approach and a draft methodology for the pilot (Phase 2).
 
 ## Agenda
 
@@ -29,7 +29,7 @@ This is a draft agenda and may change.
   <tr><th>Time</th><th>Session</th></tr>
   <tr><td>11:00 – 13:00</td><td>Introduction and lightning talks<br><span class="chair">Chair: Romain Thomas</span></td></tr>
   <tr><td>13:00 – 14:00</td><td>Lunch</td></tr>
-  <tr><td>14:00 – 15:30</td><td>Group work</td></tr>
+  <tr><td>14:00 – 15:30</td><td>Group work: From RSE activities to measurable impact</td></tr>
   <tr><td>15:30 – 16:00</td><td>Coffee break</td></tr>
   <tr><td>16:00 – 17:00</td><td>Discussion<br><span class="chair">Chair: David Shaw</span></td></tr>
   <tr><td>Evening (TBC)</td><td>Workshop dinner, sponsored by the Society of Research Software Engineering</td></tr>
@@ -40,7 +40,7 @@ This is a draft agenda and may change.
 <table class="agenda">
   <tr><th>Time</th><th>Session</th></tr>
   <tr><td>09:00 – 09:30</td><td>Coffee</td></tr>
-  <tr><td>09:30 – 11:00</td><td>Group work</td></tr>
+  <tr><td>09:30 – 11:00</td><td>Group work: Metric definitions and shortlisting</td></tr>
   <tr><td>11:00 – 11:30</td><td>Coffee break</td></tr>
   <tr><td>11:30 – 13:00</td><td>Discussion<br><span class="chair">Chair: John Fozard</span></td></tr>
   <tr><td>13:00 – 14:00</td><td>Lunch</td></tr>
