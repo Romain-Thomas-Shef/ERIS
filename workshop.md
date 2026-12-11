@@ -9,7 +9,7 @@ The first ERIS workshop launches **Phase 1: Design**. Together we will agree wha
 <table>
   <tr><th>Date</th><td>14–15 December 2026</td></tr>
   <tr><th>Time</th><td>11:00 on 14 December to 15:30 on 15 December</td></tr>
-  <tr><th>Venue</th><td>University of Sheffield</td></tr>
+  <tr><th>Venue</th><td>University of Sheffield, School of Computer Science, Lewin Lab (<a href="https://maps.app.goo.gl/YgviXb8s7BXEsHGv9" target="_blank" rel="noopener">map</a>)</td></tr>
 </table>
 
 ## Goals
