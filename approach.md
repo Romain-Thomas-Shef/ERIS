@@ -26,7 +26,6 @@ ERIS runs from **October 2026 to September 2027** in four phases.
 
 ## Principles
 
-- **Fair assessment.** The protocol will avoid relying on outputs that are linked to privilege. Results will be anonymised and aggregated: ERIS gives insight at institutional and national scale and is not a tool for rating individuals.
+- **Fair assessment.** ERIS gives insight at institutional and national scale and is not a tool for rating individuals.
 - **Breadth.** ERIS covers the full range of RSE setups, contract types and career stages, not just established teams.
 - **Inclusive workshops.** Workshops are hybrid, and travel bursaries are available so that everyone can take part.
-- **Lower travel emissions.** We start with regional N8 partners to encourage train travel, and run Phase 3 largely online.
