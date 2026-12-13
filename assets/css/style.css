@@ -75,3 +75,7 @@ h3 { color: var(--accent); margin-top: 1.75rem; }
 .team .email { margin-top: .6rem; font-size: .9rem; overflow-wrap: anywhere; }
 .agenda .chair { color: var(--muted); font-size: .88rem; font-style: italic; }
 .agenda .session-links { font-size: .88rem; }
+.site-title { display: inline-flex; align-items: baseline; gap: .75rem; letter-spacing: normal; }
+.brand { font-weight: 700; font-size: 1.6rem; letter-spacing: .04em; color: #fff; line-height: 1.1;
+  padding-bottom: 4px; background: linear-gradient(#f5c77e, #f5c77e) left bottom / 100% 4px no-repeat; border-radius: 2px; }
+.brand-sub { font-weight: 400; font-size: 1rem; color: #cfe6e4; }

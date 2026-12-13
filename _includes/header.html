@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="wrap">
-    <a class="site-title" href="{{ '/' | relative_url }}">ERIS: Evaluating RSE Impact and Scope</a>
+    <a class="site-title" href="{{ '/' | relative_url }}"><span class="brand">ERIS</span> <span class="brand-sub">Evaluating RSE Impact and Scope</span></a>
     <nav>
       {% for item in site.data.navigation %}
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
