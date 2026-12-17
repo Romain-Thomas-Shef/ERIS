@@ -20,8 +20,6 @@ The first ERIS workshop launches **Phase 1: Design**. Together we will agree wha
 
 ## Agenda
 
-This is a draft agenda and may change.
-
 ### Monday 14 December
 
 <table class="agenda">
