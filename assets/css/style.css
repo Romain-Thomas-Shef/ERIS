@@ -79,3 +79,10 @@ h3 { color: var(--accent); margin-top: 1.75rem; }
 .brand { font-weight: 700; font-size: 1.6rem; letter-spacing: .04em; color: #fff; line-height: 1.1;
   padding-bottom: 4px; background: linear-gradient(#f5c77e, #f5c77e) left bottom / 100% 4px no-repeat; border-radius: 2px; }
 .brand-sub { font-weight: 400; font-size: 1rem; color: #cfe6e4; }
+.status { display: inline-block; margin-left: .5rem; padding: .1rem .55rem; border-radius: 999px; font-size: .75rem; font-weight: 600; vertical-align: middle; }
+.status.done { background: var(--c); color: #fff; }
+.phases .status-note { margin-top: .5rem; font-size: .88rem; color: var(--muted); }
+.participants { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .5rem 1rem; padding: 0; list-style: none; }
+.participants li { padding: .5rem .75rem; border-left: 3px solid var(--accent); background: var(--sand); border-radius: 4px; }
+.participants .name { display: block; font-weight: 600; }
+.participants .org { display: block; font-size: .88rem; color: var(--muted); }

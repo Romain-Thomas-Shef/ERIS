@@ -10,10 +10,6 @@ Research software engineers (RSEs) are increasingly essential to research, but t
 
 This gives an incomplete picture of RSE impact. RSE leaders find it harder to make the case for their teams, and individual RSEs find it harder to get promoted, change jobs or be recognised as technical experts.
 
-<div class="callout">
-  <p><strong>ERIS workshop 2026 coming up.</strong> See the <a href="{{ '/workshop/' | relative_url }}">workshop page</a> for details.</p>
-</div>
-
 ## What ERIS will do
 
 ERIS will develop a **replicable methodology that RSE teams can use to measure the impact of their activities**. It will:

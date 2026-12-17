@@ -7,8 +7,9 @@ ERIS runs from **October 2026 to September 2027** in four phases.
 
 <ol class="phases">
   <li>
-    <h3>Phase 1 · Design</h3>
-    <p>A kickoff workshop brings together RSEs from the partner institutions and Hidden REF collaborators. Together we will define what RSE impact is, consider the full range of RSE activities, and agree a methodology to measure it. The focus is on impact that traditional academic outputs cannot show.</p>
+    <h3>Phase 1 · Design <span class="status done">✓ Completed</span></h3>
+    <p>A kickoff workshop brought together RSEs from the partner institutions and Hidden REF collaborators. Together we defined what RSE impact is, considered the full range of RSE activities, and agreed a methodology to measure it. The focus is on impact that traditional academic outputs cannot show.</p>
+    <p class="status-note">Workshop held in Sheffield, 14–15 December 2026.</p>
   </li>
   <li>
     <h3>Phase 2 · Pilot</h3>
