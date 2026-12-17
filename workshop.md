@@ -29,7 +29,7 @@ This is a draft agenda and may change.
   <tr><th>Time</th><th>Session</th></tr>
   <tr><td>11:00 – 13:00</td><td><a href="https://docs.google.com/presentation/d/1KHkaiFQaS7-prQKHf1jsmprVjyNEM9YfhwUj8RejeVc/edit?usp=sharing" target="_blank" rel="noopener">Introduction</a> and <a href="https://docs.google.com/presentation/d/1dJy2NsZbYdcif4qqiktqAtIe_89xeRWG1g2633tT5k8/edit?usp=sharing" target="_blank" rel="noopener">lightning talks</a><br><span class="chair">Chair: Romain Thomas</span></td></tr>
   <tr><td>13:00 – 14:00</td><td>Lunch</td></tr>
-  <tr><td>14:00 – 15:30</td><td>Group work: From RSE activities to measurable impact<br><span class="session-links"><a href="https://docs.google.com/spreadsheets/d/1a7-zmtX6JWM4ObyPgXvNVG6IPh2ympip7XLJzusLCEo/edit?usp=sharing" target="_blank" rel="noopener">Activities &amp; metrics sheet</a> (one tab per group)</span></td></tr>
+  <tr><td>14:00 – 15:30</td><td>Group work: From RSE activities to measurable impact</td></tr>
   <tr><td>15:30 – 16:00</td><td>Coffee break</td></tr>
   <tr><td>16:00 – 17:00</td><td>Discussion<br><span class="chair">Chair: David Shaw</span></td></tr>
   <tr><td>Evening (TBC)</td><td>Workshop dinner, sponsored by the Society of Research Software Engineering</td></tr>
@@ -46,6 +46,14 @@ This is a draft agenda and may change.
   <tr><td>13:00 – 14:00</td><td>Lunch</td></tr>
   <tr><td>14:00 – 15:30</td><td>Wrap-up<br><span class="chair">Chair: Romain Thomas</span></td></tr>
 </table>
+
+## Participants
+
+<ul class="participants">
+{%- for p in site.data.participants %}
+  <li><span class="name">{{ p.name }}</span><span class="org">{{ p.org }}</span></li>
+{%- endfor %}
+</ul>
 
 ## Before the workshop
 
