@@ -14,10 +14,9 @@ The first ERIS workshop launches **Phase 1: Design**. Together we will agree wha
 
 ## Goals
 
-- Agree a shared definition of RSE impact.
-- Map the full range of RSE activities, including those that institutional systems don't record.
-- Compare what each partner team currently records, and how.
-- Agree a common approach and a draft methodology for the pilot (Phase 2).
+- Consider the full range of RSE activities, including those that institutional systems don't record.
+- Define what RSE impact is.
+- Define how RSE impact can be measured.
 
 ## Agenda
 
