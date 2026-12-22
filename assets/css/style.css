@@ -159,4 +159,5 @@ h3 { color: var(--accent); margin-top: 1.75rem; }
 .card th { width: 11rem; text-align: left; vertical-align: top; color: var(--muted); font-weight: 600; }
 .card th, .card td { padding: .4rem .8rem; border: 0; }
 .muted { color: var(--muted); }
+.card td ul { margin: 0; padding-left: 1.1rem; }
 @media (max-width: 600px) { .card th { width: 7rem; } }

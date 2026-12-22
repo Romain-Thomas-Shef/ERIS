@@ -1,62 +1,594 @@
-# Final ERIS metric list, from the ERIS workshop 2026 report (21 Dec 2026).
-# id: as numbered in the report.
-# evidence: count | ratio | money | effort | survey | story | count+story
-# holders: who holds the data
+# Generated from the ERIS workshop 2026 report (Google Doc, plain-text export).
+# Text is as written in the report, with spelling/grammar fixes only.
+# evidence (count | ratio | money | effort | survey | story | count+story) and holders
+# are added for the charts.
+---
 areas:
-  - key: collab
-    name: Collaboration & funding
-  - key: software
-    name: Software & outputs
-  - key: training
-    name: Training
-  - key: community
-    name: Community & recognition
-  - key: other
-    name: Others
-
+- key: collab
+  name: Collaboration & funding
+- key: software
+  name: Software & outputs
+- key: training
+  name: Training
+- key: community
+  name: Community & recognition
+- key: other
+  name: Others
 metrics:
-  - {id: C1, area: collab, name: Enquiry conversion rate, measures: "How many PIs who contact the team go on to actual RSE work.", evidence_text: "Projects with RSE work ÷ PIs who made contact", evidence: ratio, source: "RSE team / HoRSE", holders: [RSE team, HoRSE], why: "Shows how much of the demand reaching the team turns into actual work.", risks: "", related: [C6]}
-  - {id: C2, area: collab, name: Grant success with RSE, measures: "Difference in success rate between grants with RSE time and the institution overall.", evidence_text: "Success rate with RSE time ÷ institution success rate", evidence: ratio, source: "RSE team / HoRSE / research office", holders: [RSE team, HoRSE, Research office], why: "It can show that RSEs increase grant success.", risks: "Can be done periodically.", related: []}
-  - {id: C3, area: collab, name: Grant income collaboration, measures: "Total value of current research grants on which the RSE team worked during the year (12 months or financial year).", evidence_text: "Sum of total grant value", evidence: money, source: "RSE team / finance team", holders: [RSE team, Finance], why: "Shows the scale of research the team works on, in money institutional leadership understands.", risks: "Overclaims when a small RSE allocation is on a multi-million-pound grant.", related: []}
-  - {id: C4, area: collab, name: Cost recovery, measures: "Share of salary costs recovered through income.", evidence_text: "All income ÷ salary cost (%)", evidence: ratio, source: "HoRSE / finance team", holders: [HoRSE, Finance], why: "Shows financial sustainability.", risks: "Lower cost recovery does not mean financially unstable: approved internal projects lower it. Core-funded teams might look worse.", related: [C5]}
-  - {id: C5, area: collab, name: Allocation rate, measures: "Share of staff time allocated to projects.", evidence_text: "Total allocated FTE ÷ total team FTE (%)", evidence: ratio, source: "HoRSE", holders: [HoRSE], why: "Shows how much of the team's time goes to projects.", risks: "", related: [C4]}
-  - {id: C6, area: collab, name: Projects in the last 12 months, measures: "Number of projects with RSE involvement in the previous 12 months.", evidence_text: "Sum of active projects during the year", evidence: count, source: "HoRSE", holders: [HoRSE], why: "A simple baseline of how many projects the team works on in a year.", risks: "A project is a collaboration of more than a day of work. 12 months or financial year.", related: [C4]}
-  - {id: C7, area: collab, name: Self recovery, measures: "Money won with RSE team members named as co-I or PI.", evidence_text: "Sum of grant value", evidence: money, source: "RSE team / finance team", holders: [RSE team, Finance], why: "Shows RSEs leading research, not only supporting it.", risks: "Only possible in teams where RSEs can be co-Is or PIs.", related: [C2, C3, C4, C8]}
-  - {id: C8, area: collab, name: Independent fellowship, measures: "Fellowships that fund an RSE's own salary.", evidence_text: "No calculation: a story", evidence: story, source: "RSE team", holders: [RSE team], why: "Shows RSEs recognised as researchers in their own right.", risks: "Rare, often needs a PhD.", related: [CR4]}
-  - {id: C9, area: collab, name: Returning collaborators, measures: "Collaborators who come back for more collaboration.", evidence_text: "Number of collaborators the team worked with more than once", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the value of the RSE team.", risks: "Needs a time window. Could be generalised to research groups rather than individual collaborators.", related: [C6, T4, T10]}
-  - {id: C10, area: collab, name: Institutional reach, measures: "Coverage of the university.", evidence_text: "Number of schools and of faculties the RSE team collaborates with", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the breadth of research domains the RSE team works in.", risks: "Could be done by year.", related: [C6, C9]}
-  - {id: C11, area: collab, name: Unmet demand / declined projects, measures: "How often the team needs to decline projects.", evidence_text: "FTE declined", evidence: effort, source: "RSE team", holders: [RSE team], why: "Shows the demand for collaboration that cannot be met.", risks: "A strong argument for funding and posts. Alternative: how many projects have been pushed back.", related: [C1, C5, T5]}
-
-  - {id: O1, area: software, name: Open source rate, measures: "How much RSE work is released openly when nothing prevents it.", evidence_text: "Open-sourced software ÷ all software worked on, excluding projects that cannot be opened", evidence: ratio, source: "RSE team", holders: [RSE team], why: "Shows commitment to open research.", risks: "Define what can and cannot be opened.", related: [O2, O3]}
-  - {id: O2, area: software, name: Open releases, measures: "Number of open-source packages released under an open licence.", evidence_text: "Count over a defined period", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the volume of software shared with the research community.", risks: "", related: [O1, O3]}
-  - {id: O3, area: software, name: Software DOIs, measures: "Number of citable software packages.", evidence_text: "Number of software with a DOI", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows that software is archived and citable.", risks: "A DOI shows citability, not use.", related: [O1, O2]}
-  - {id: O4, area: software, name: FAIRness of software, measures: "How FAIR the software is.", evidence_text: "Depends on the assessment tool used", evidence: survey, source: "RSE team", holders: [RSE team], why: "Shows software follows good practice and can be reused.", risks: "Tools listed at fairassist.org and fair-impact.eu. Might be a good internal metric as well.", related: [O3]}
-  - {id: O5, area: software, name: Research software maintenance, measures: "Time spent on software maintenance.", evidence_text: "Hours or days of maintenance; uptime (online services); security", evidence: effort, source: "RSE team", holders: [RSE team], why: "Makes visible the maintenance that keeps research alive.", risks: "The line between maintenance and new features is unclear. Counting the FTE allocated to maintenance would be simpler.", related: [C5]}
-  - {id: O6, area: software, name: Software papers, measures: "Peer-reviewed software publications.", evidence_text: "Number of peer-reviewed software publications with an RSE co-author", evidence: count, source: "RSE team", holders: [RSE team], why: "Recognised more easily by institutions.", risks: "", related: [O3]}
-  - {id: O7, area: software, name: Usage of online services, measures: "Number of human visitors to an online service developed by RSEs.", evidence_text: "Web analytics", evidence: count, source: "Web analytics", holders: [Web analytics], why: "A reach measure.", risks: "Only for teams developing this kind of service. Needs bot filtering.", related: [O5]}
-  - {id: O8, area: software, name: Software reach & impact, measures: "How software has been used and its impact in the research domain.", evidence_text: "Story", evidence: story, source: "PI of the research project", holders: [PIs], why: "Captures the impact numbers miss.", risks: "A case-study template would make it easier for PIs.", related: []}
-  - {id: O9, area: software, name: Traditional outputs, measures: "Trackable outputs from projects where an RSE is a co-author, named or acknowledged.", evidence_text: "Count of DOI-trackable outputs", evidence: count, source: "PI / RSE team", holders: [PIs, RSE team], why: "Familiar to institutions.", risks: "Record the type of credit separately: acknowledgement and co-authorship are very different.", related: [O3, O6]}
-  - {id: O10, area: software, name: REF contributions, measures: "REF contributions with RSE involvement.", evidence_text: "Count of occurrences; REF impact case studies (story)", evidence: count+story, source: "PIs", holders: [PIs], why: "Strong evidence of participation in research.", risks: "UK universities only. Impact case studies are strong evidence of impact outside academia.", related: [O3, O6, O7, O8, O9]}
-  - {id: O11, area: software, name: IP and spinouts, measures: "IP ownership and creation, and spinout creation or involvement.", evidence_text: "Story", evidence: story, source: "PIs / RSE team", holders: [PIs, RSE team], why: "Very high value.", risks: "Rare, but high value.", related: [O10]}
-
-  - {id: T1, area: training, name: Registrations, measures: "The number of registrations.", evidence_text: "Registrations to the training", evidence: count, source: "RSE team or booking system, depending on the institution", holders: [RSE team, Booking system], why: "Measures interest and demand.", risks: "Measures interest only.", related: []}
-  - {id: T2, area: training, name: Number of courses delivered, measures: "How much training the team provides.", evidence_text: "Sessions given in the last 12 months", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the volume and range of training provided.", risks: "", related: [T1]}
-  - {id: T3, area: training, name: Attendance rate, measures: "How many people turn up to the course.", evidence_text: "Attendees ÷ registrations (%)", evidence: ratio, source: "RSE team", holders: [RSE team], why: "Shows whether registrations turn into people actually learning something.", risks: "Also reflects no-shows.", related: [T1, T2]}
-  - {id: T4, area: training, name: Returning requests for training, measures: "Departments or teams that ask for bespoke training and come back for more.", evidence_text: "Story", evidence: story, source: "RSE team", holders: [RSE team], why: "A strong signal that the training delivers value.", risks: "", related: [T2]}
-  - {id: T5, area: training, name: Training effort, measures: "Time the RSE team takes to prepare and deliver training sessions.", evidence_text: "Hours or days (% FTE if volume allows)", evidence: effort, source: "RSE team", holders: [RSE team], why: "Training is often voluntary but has a real time cost.", risks: "", related: [T2]}
-  - {id: T6, area: training, name: Training feedback, measures: "Satisfaction of attendees.", evidence_text: "Feedback survey or Net Promoter Score", evidence: survey, source: "RSE team", holders: [RSE team], why: "Steers future delivery plans and shows the university this is a valuable activity.", risks: "Can swing a lot in small groups.", related: [T7]}
-  - {id: T7, area: training, name: Long-term training impact, measures: "Whether people use the skills they learned during the training.", evidence_text: "12-week feedback", evidence: survey, source: "RSE team", holders: [RSE team], why: "The closest metric to real training impact.", risks: "Low response rate.", related: [T6]}
-  - {id: T8, area: training, name: Training income, measures: "The financial value training brings.", evidence_text: "Income − cost of training", evidence: money, source: "Finance team / HoRSE", holders: [Finance, HoRSE], why: "For teams with training income, another way to justify it.", risks: "Not applicable to teams whose training is free.", related: [T5]}
-  - {id: T9, area: training, name: Change in attendance, measures: "Whether a training course is still needed.", evidence_text: "Attendance rate over time", evidence: ratio, source: "HoRSE", holders: [HoRSE], why: "Helps decide whether to change the training portfolio.", risks: "Internal metric.", related: [T3]}
-  - {id: T10, area: training, name: Returning attendees, measures: "Whether people come back for other training.", evidence_text: "Number of people who came back", evidence: count, source: "HoRSE / booking system", holders: [HoRSE, Booking system], why: "Shows retention and value.", risks: "Internal metric.", related: [T3]}
-
-  - {id: CR1, area: community, name: Event contributions, measures: "Active contributions by team members to events (posters, talks, workshops), at conferences or in-house.", evidence_text: "Count", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows that the team shares its work and expertise.", risks: "Highly depends on available funding.", related: []}
-  - {id: CR2, area: community, name: Event organisation, measures: "Events organised by team members, including in-house.", evidence_text: "Count; attendees; number of institutions", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the team builds community and leadership.", risks: "", related: [CR1]}
-  - {id: CR3, area: community, name: Community roles, measures: "Staff with defined roles in the RSE community or in their own institution.", evidence_text: "Number of current appointments", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows the team's standing and leadership in the wider community.", risks: "", related: [CR2]}
-  - {id: CR4, area: community, name: Awards, measures: "Any kind of award (prize, fellowship, etc.).", evidence_text: "Story", evidence: story, source: "RSE team", holders: [RSE team], why: "External recognition of the team's quality.", risks: "Individual recognition is worth highlighting as a team.", related: [CR5]}
-  - {id: CR5, area: community, name: Invitations, measures: "Invitations to RSEs: invited talks, panels, guest lectures.", evidence_text: "Story", evidence: story, source: "RSE team", holders: [RSE team], why: "Shows the team's expertise is sought out.", risks: "Individual invitations are worth highlighting as a team.", related: [CR4]}
-  - {id: CR6, area: community, name: Supervision / mentorship, measures: "How the team mentors junior people.", evidence_text: "Story or count", evidence: count+story, source: "RSE team", holders: [RSE team], why: "Shows the team takes an interest in shaping the next generation.", risks: "", related: [CR3]}
-  - {id: CR7, area: community, name: Reviewing / editing, measures: "Reviewer and editor roles.", evidence_text: "Count", evidence: count, source: "RSE team", holders: [RSE team], why: "Shows RSE expertise is used to improve other people's work.", risks: "Something institutions understand.", related: [CR3]}
-  - {id: CR8, area: community, name: Public outreach, measures: "Contributions to the local non-academic community.", evidence_text: "Story", evidence: story, source: "RSE team", holders: [RSE team], why: "Shows the societal impact of the RSE team.", risks: "Rare.", related: [CR2]}
-
-  - {id: X1, area: other, name: Green RSE, measures: "How green the RSE team is.", evidence_text: "Green Disc certification", evidence: survey, source: "RSE team", holders: [RSE team], why: "Environmental sustainability.", risks: "Certification is sometimes done at team level, sometimes at department level.", related: []}
+- id: C1
+  area: collab
+  name: Enquiry conversion rate
+  measures: How many PIs who contact the team go on to actual RSE work
+  evidence_text: Projects with RSE work / PIs who made contact.
+  evidence: ratio
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows how much the demand reaching the team turns into actual work
+  risks: N.A.
+  related:
+  - C6
+- id: C2
+  area: collab
+  name: Grant success with RSE
+  measures: Difference in success rate between grants with RSE time and the institution overall
+  evidence_text: Success rate with RSE time ÷ Institution success rate
+  evidence: ratio
+  source: RSE team / Research office of one’s institution.
+  holders:
+  - RSE team
+  - Research office
+  why: It can show that we increase grant success
+  risks: This can be done periodically
+  related: []
+- id: C3
+  area: collab
+  name: Grant income collaboration
+  measures: Total value of current research grants on which the RSE team worked during the year (12 months or financial year)
+  evidence_text: Sum of total grant value
+  evidence: money
+  source: RSE team / Finance team
+  holders:
+  - RSE team
+  - Finance
+  why: Shows the scale of research the team works on, in money institutional leadership understands.
+  risks: Overclaims when a small RSE allocation is on a X million pounds grant.
+  related: []
+- id: C4
+  area: collab
+  name: Cost recovery
+  measures: Share of salary costs recovered through income
+  evidence_text: All income ÷ salary cost [%]
+  evidence: ratio
+  source: RSE team / Finance team
+  holders:
+  - RSE team
+  - Finance
+  why: Shows financial sustainability
+  risks: |-
+    - Lower cost recovery does not mean financially unstable. Internal projects might have been approved and will lower the cost recovery.
+    - Core-funded teams might look
+  related:
+  - C5
+- id: C5
+  area: collab
+  name: Allocation rate
+  measures: Share of staff time allocated to projects
+  evidence_text: Total allocated FTE / Total team FTE [%]
+  evidence: ratio
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows how much of the team time goes to projects
+  risks: ''
+  related:
+  - C4
+- id: C6
+  area: collab
+  name: Projects in the last 12 months
+  measures: Number of projects with RSE involvements in the previous 12 months.
+  evidence_text: Sum of active projects during the year
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: A simple baseline of how many projects the team is working on in a year.
+  risks: |-
+    -A project is defined as a collaboration that is more than a day of work.
+    -12 months or in financial year
+  related:
+  - C4
+- id: C7
+  area: collab
+  name: Self recovery
+  measures: Money won with RSE team members named as Co-I or PI
+  evidence_text: Sum of grant value
+  evidence: money
+  source: RSE team / Finance team
+  holders:
+  - RSE team
+  - Finance
+  why: Shows RSE leading research, not only supporting
+  risks: Only possible in teams where RSEs can be co-Is or PIs
+  related:
+  - C2
+  - C3
+  - C4
+  - C8
+- id: C8
+  area: collab
+  name: Independent Fellowship
+  measures: Fellowships that fund RSE’s own salary
+  evidence_text: No calculation, but a Story.
+  evidence: story
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows RSEs recognised as researchers in their own right
+  risks: Rare, often needs a PhD.
+  related:
+  - CR4
+- id: C9
+  area: collab
+  name: Returning Collaborators
+  measures: Collaborators who come back for more collaboration
+  evidence_text: Number of collaborators who the team worked with for more than once.
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the value of the RSE team
+  risks: |-
+    -Needs a time window.
+    -Could be generalised for “research groups” instead of simply as collaborators.
+  related:
+  - C6
+  - T4
+  - T10
+- id: C10
+  area: collab
+  name: Institutional reach
+  measures: Coverage of the university
+  evidence_text: |-
+    -Number of schools the RSE team collaborates with
+    -Number of faculties the RSE team collaborates with
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the breadth of research domain the RSE team is working on
+  risks: "-Could be done by year."
+  related:
+  - C6
+  - C9
+- id: C11
+  area: collab
+  name: Unmet demand/declined projects
+  measures: How often we need to decline projects
+  evidence_text: Number of FTE that have been declined
+  evidence: effort
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the demand for collaboration that cannot be met
+  risks: |-
+    -Strong argument for funding/posts
+    -Alternative: how many projects have been pushed back?
+  related:
+  - C1
+  - C5
+  - T5
+- id: O1
+  area: software
+  name: Open source rate
+  measures: How much RSE work is released openly when nothing prevents it.
+  evidence_text: Open sourced software ÷ All software worked on, excluding projects that cannot be opened.
+  evidence: ratio
+  source: RSE Team
+  holders:
+  - RSE team
+  why: Shows commitment to open research
+  risks: "-Define what CAN be and CANNOT be opened."
+  related:
+  - O2
+  - O3
+- id: O2
+  area: software
+  name: Open Releases
+  measures: Number of open sources packages released under an open licence.
+  evidence_text: Count over a defined period
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the volume of software shared with the research community.
+  risks: ''
+  related:
+  - O1
+  - O3
+- id: O3
+  area: software
+  name: Software DOIs
+  measures: Number of citable software
+  evidence_text: Number of software with a DOI
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows that software is archived and citable.
+  risks: "-A DOI shows citability, not use"
+  related:
+  - O1
+  - O2
+- id: O4
+  area: software
+  name: FAIRness of software
+  measures: How FAIR the software is
+  evidence_text: Depends on the tool used
+  evidence: survey
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows software follows good practice and can be reused
+  risks: |-
+    -https://fairassist.org/tools
+    -https://fair-impact.eu/fair-assessment-tools
+    -Might be a good internal metric as well
+  related:
+  - O3
+- id: O5
+  area: software
+  name: Research Software Maintenance
+  measures: Time spent on software maintenance
+  evidence_text: |-
+    - Number of hours/days dedicated to maintenance efforts
+    - uptime (if online service)
+    - Security
+  evidence: effort
+  source: RSE team
+  holders:
+  - RSE team
+  why: Make visible the maintenance that keeps research alive.
+  risks: Line between maintenance and new features is unclear. Could be counting the FTE allocated to maintenance, to simplify.
+  related:
+  - C5
+- id: O6
+  area: software
+  name: Software Papers
+  measures: Peer-reviewed software publication
+  evidence_text: Number of software peer reviewed publications where a RSE is co-author.
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Recognised more easily by institutions.
+  risks: ''
+  related:
+  - O3
+- id: O7
+  area: software
+  name: Usage of online services
+  measures: Number of human visitors to an online service developed by RSEs
+  evidence_text: Web analytics
+  evidence: count
+  source: Web analytics
+  holders:
+  - Web analytics
+  why: A reach measure.
+  risks: |-
+    -Only for teams developing this kind of service
+    -Needs bot filtering
+  related:
+  - O5
+- id: O8
+  area: software
+  name: Software reach & impact
+  measures: How software has been used and its impact in the research domain
+  evidence_text: Story
+  evidence: story
+  source: PI of research project
+  holders:
+  - PIs
+  why: Captures impact numbers miss.
+  risks: "-Maybe use a template of case study to make it easier for PIs"
+  related: []
+- id: O9
+  area: software
+  name: Traditional outputs
+  measures: Trackable outputs from projects where an RSE is a co-author, named or acknowledged
+  evidence_text: Count of outputs (DOI-trackable)
+  evidence: count
+  source: PI/RSE team
+  holders:
+  - RSE team
+  - PIs
+  why: Familiar to institutions.
+  risks: Record the type of credit separately, acknowledgement and co-authorship are very different credits.
+  related:
+  - O3
+  - O6
+- id: O10
+  area: software
+  name: REF contributions
+  measures: REF contribution with RSE involvement
+  evidence_text: Counting occurrences, REF case studies (story)
+  evidence: count+story
+  source: PIs
+  holders:
+  - PIs
+  why: Strong evidence of participation in research.
+  risks: |-
+    -UK only, and for university only.
+    -In the case of case studies, it is a strong evidence of Impact outside academia
+  related:
+  - O3
+  - O6
+  - O7
+  - O8
+  - O9
+- id: O11
+  area: software
+  name: IP and spinouts
+  measures: IP ownership, creation and spinouts creation or involvement
+  evidence_text: Story
+  evidence: story
+  source: PIs/RSE team
+  holders:
+  - RSE team
+  - PIs
+  why: It has a very high value
+  risks: Rare, but high value
+  related:
+  - O10
+- id: T1
+  area: training
+  name: Registrations
+  measures: The number of registrations
+  evidence_text: Registration number to the training
+  evidence: count
+  source: Depending on the institution, RSE team, or booking system
+  holders:
+  - RSE team
+  - Booking system
+  why: It measures the interest and demand
+  risks: It measures interest only
+  related: []
+- id: T2
+  area: training
+  name: Number of courses delivered
+  measures: How much training the team is providing
+  evidence_text: Count the number of session given during the last 12 months
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: It shows the volume and range of training provided
+  risks: ''
+  related:
+  - T1
+- id: T3
+  area: training
+  name: Attendance rate
+  measures: How much people are turning up to the course
+  evidence_text: Number of attendees ÷ Number of registrations [%]
+  evidence: ratio
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows whether registrations turn into actual people learning something.
+  risks: Also reflects no-shows.
+  related:
+  - T1
+  - T2
+- id: T4
+  area: training
+  name: Returning requests for training
+  measures: Department or teams who ask for bespoke training and which are coming back for more training delivery
+  evidence_text: Story
+  evidence: story
+  source: RSE team
+  holders:
+  - RSE team
+  why: Strong signal that the training delivers value
+  risks: ''
+  related:
+  - T2
+- id: T5
+  area: training
+  name: Training effort
+  measures: Measure the time it takes the RSE team to prepare and deliver the training sessions
+  evidence_text: Hours/Days (if volume allows, %FTE)
+  evidence: effort
+  source: RSE team
+  holders:
+  - RSE team
+  why: Training is often done on a voluntary basis but has a real time cost.
+  risks: ''
+  related:
+  - T2
+- id: T6
+  area: training
+  name: Training feedback
+  measures: Satisfaction of attendees
+  evidence_text: Feedback survey or Net promoter Score
+  evidence: survey
+  source: RSE team
+  holders:
+  - RSE team
+  why: Allows us to steer future delivery plans, show the University that this is a valuable activity
+  risks: Can swing a lot in small groups
+  related:
+  - T7
+- id: T7
+  area: training
+  name: Long term training impact
+  measures: Are people using the skills they learned during the training
+  evidence_text: 12 week feedback
+  evidence: survey
+  source: RSE team
+  holders:
+  - RSE team
+  why: Closest metric to real training impact
+  risks: Low response rate
+  related:
+  - T6
+- id: T8
+  area: training
+  name: Training income
+  measures: What financial value training brings.
+  evidence_text: Sum of money - cost of training
+  evidence: money
+  source: Financial team / RSE team
+  holders:
+  - RSE team
+  - Finance
+  why: For teams who get a financial income from training this is another way to justify it.
+  risks: Not applicable to team whose training is free
+  related:
+  - T5
+- id: T9
+  area: training
+  name: Change in attendance
+  measures: Measures if a training is still needed or not
+  evidence_text: Evolution of the attendance rate over time
+  evidence: ratio
+  source: RSE team
+  holders:
+  - RSE team
+  why: To decide if the team not to change its training portfolio
+  risks: Internal metric
+  related:
+  - T3
+- id: T10
+  area: training
+  name: Returning attendees
+  measures: Measure if people are coming for different trainings
+  evidence_text: Number of people who came back
+  evidence: count
+  source: RSE team /Booking system
+  holders:
+  - RSE team
+  - Booking system
+  why: It is a retention and value
+  risks: Internal metric
+  related:
+  - T3
+- id: CR1
+  area: community
+  name: Events contribution
+  measures: Active contributions by team members to events (poster, talks, workshop). This can be conferences or in-house events.
+  evidence_text: Count
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows that the team shares its work and expertise
+  risks: Highly depends on available funding
+  related: []
+- id: CR2
+  area: community
+  name: Event organisation
+  measures: Events organised by members of the team, including in-house project (one’s own institution)
+  evidence_text: |-
+    3 possible measures:
+    -Counts
+    -Attendees
+    -Number of institutions.
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the team builds community and leadership
+  risks: ''
+  related:
+  - CR1
+- id: CR3
+  area: community
+  name: Community Roles
+  measures: Staff involved in the community with defined particular roles. This can be in the RSE community or inside one’s own institution.
+  evidence_text: Number of current appointments
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the team’s standing and leadership in the wider community.
+  risks: ''
+  related:
+  - CR2
+- id: CR4
+  area: community
+  name: Award
+  measures: Any kind of award (prize, IRS fellowship, etc)
+  evidence_text: Story
+  evidence: story
+  source: RSE team
+  holders:
+  - RSE team
+  why: External recognition of the team’s quality
+  risks: "-Even individual recognition is good to be highlighted as a team."
+  related:
+  - CR5
+- id: CR5
+  area: community
+  name: Invitations
+  measures: 'Invitation to RSEs: invited talk, panels, guest lectures.'
+  evidence_text: Story
+  evidence: story
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the team’s expertise is sought out
+  risks: "-Even individual invitations are good to be highlighted as a team."
+  related:
+  - CR4
+- id: CR6
+  area: community
+  name: Supervision/Mentorship
+  measures: How the team is involved in mentoring junior people
+  evidence_text: Story/Count
+  evidence: count+story
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows that the team takes an interest in shaping the next generation
+  risks: ''
+  related:
+  - CR3
+- id: CR7
+  area: community
+  name: Reviewing/Editing
+  measures: The number of reviewer and editor roles
+  evidence_text: Count
+  evidence: count
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows RSE expertise is used to improve other peoples work
+  risks: "-This is something that institutions understand"
+  related:
+  - CR3
+- id: CR8
+  area: community
+  name: Public outreach
+  measures: Contribution to local non-academic community
+  evidence_text: Story
+  evidence: story
+  source: RSE team
+  holders:
+  - RSE team
+  why: Shows the societal impact of the RSE team
+  risks: "-Rare"
+  related:
+  - CR2
+- id: X1
+  area: other
+  name: Green RSE
+  measures: How green is the RSE team
+  evidence_text: Green Disc certification
+  evidence: survey
+  source: RSE team
+  holders:
+  - RSE team
+  why: Environmental sustainability
+  risks: "-Sometimes the certification is done at the team level, sometimes at the department level"
+  related: []

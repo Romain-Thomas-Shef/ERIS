@@ -228,21 +228,34 @@
 
   // ---------- catalogue ----------
   var cardsEl = document.getElementById("cards");
-  var EV_LABEL = {}; EVIDENCE.forEach(function (e) { EV_LABEL[e.key] = e.label; });
   cardsEl.innerHTML = M.map(function (m) {
     var rel = m.related.length ? m.related.map(function (r) {
       return '<a href="#metric-' + r + '" data-open="' + r + '">' + r + "</a>";
-    }).join(", ") : "—";
-    function row(k, v) { return v ? "<tr><th>" + k + "</th><td>" + v + "</td></tr>" : ""; }
+    }).join(", ") : "";
+    function row(k, v) { return "<tr><th>" + k + "</th><td>" + (v || "") + "</td></tr>"; }
+    // Keep the report's line breaks; lines starting with "-" become a bullet list.
+    function fmt(v) {
+      if (!v || /^\s*N\.?\s*A\.?\s*$/i.test(v)) return "";  // "N.A." shows as an empty row
+      var out = "", list = [];
+      function flush() { if (list.length) { out += "<ul>" + list.join("") + "</ul>"; list = []; } }
+      v.split("\n").forEach(function (ln) {
+        var b = ln.match(/^\s*-\s*(.*)$/);
+        if (b) list.push("<li>" + linkify(esc(b[1])) + "</li>");
+        else { flush(); out += (out ? "<br>" : "") + linkify(esc(ln)); }
+      });
+      flush();
+      return out;
+    }
+    function linkify(h) { return h.replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>'); }
     return '<details class="card" id="metric-' + m.id + '" data-area="' + m.area + '">' +
       '<summary><span class="badge area-' + m.area + '">' + m.id + "</span>" +
       '<span class="card-name">' + esc(m.name) + "</span></summary>" +
       "<table>" +
-      row("What it measures", esc(m.measures)) +
-      row("Evidence", esc(m.evidence_text) + ' <span class="muted">(' + EV_LABEL[m.evidence] + ")</span>") +
-      row("Data source", esc(m.source)) +
-      row("Why it matters", esc(m.why)) +
-      row("Risks / comments", esc(m.risks)) +
+      row("What it measures", fmt(m.measures)) +
+      row("Evidence", fmt(m.evidence_text)) +
+      row("Data source", fmt(m.source)) +
+      row("Why it matters", fmt(m.why)) +
+      row("Risks/caveat/comments", fmt(m.risks)) +
       row("Related", rel) +
       "</table></details>";
   }).join("");
